@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ONESTEPヒィルム | 学生映像制作チーム</title>
+    <style>
+      :root {
+        --bg: #0e0f12;
+        --card: #171923;
+        --text: #f4f6ff;
+        --muted: #b8bfd9;
+        --accent: #5aa0ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+        background: radial-gradient(circle at top, #1b1f2f 0%, var(--bg) 45%);
+        color: var(--text);
+        line-height: 1.7;
+      }
+
+      .container {
+        width: min(960px, 92%);
+        margin: 0 auto;
+      }
+
+      header {
+        padding: 72px 0 48px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 6vw, 3.2rem);
+        letter-spacing: 0.06em;
+      }
+
+      .lead {
+        margin-top: 14px;
+        font-size: clamp(1rem, 2.8vw, 1.2rem);
+        color: var(--muted);
+        max-width: 38rem;
+      }
+
+      .cta {
+        margin-top: 28px;
+        display: inline-block;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        padding: 12px 22px;
+        border-radius: 999px;
+        font-weight: 700;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+        margin: 42px 0 64px;
+      }
+
+      .card {
+        background: color-mix(in srgb, var(--card) 92%, white 8%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 14px;
+        padding: 18px;
+      }
+
+      .card h2 {
+        margin-top: 0;
+        font-size: 1.15rem;
+      }
+
+      footer {
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        padding: 26px 0 40px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>ONESTEPヒィルム</h1>
+        <p class="lead">
+          学生が一歩ずつ成長しながら、企画・撮影・編集までを行う映像制作チーム。
+          学園祭、MV、ショートドキュメンタリーなど、若い視点でストーリーを映像化します。
+        </p>
+        <a class="cta" href="#contact">撮影相談をする</a>
+      </header>
+
+      <main>
+        <section class="grid">
+          <article class="card">
+            <h2>私たちについて</h2>
+            <p>
+              ONESTEPヒィルムは、映像制作を学ぶ学生メンバーで構成されたクリエイティブチームです。
+              "一歩ずつ挑戦する"をコンセプトに、実践を通じて作品を作り続けています。
+            </p>
+          </article>
+          <article class="card">
+            <h2>できること</h2>
+            <p>
+              イベント撮影、インタビュー撮影、SNS向け短尺動画、編集・テロップ制作、
+              プロモーション映像まで幅広く対応します。
+            </p>
+          </article>
+          <article class="card" id="contact">
+            <h2>お問い合わせ</h2>
+            <p>
+              学内団体・地域イベント・個人プロジェクトなど、まずはお気軽にご相談ください。<br />
+              メール: info@onestep-film.example
+            </p>
+          </article>
+        </section>
+      </main>
+
+      <footer>© 2026 ONESTEPヒィルム / Student Film Collective</footer>
+    </div>
+  </body>
+</html>
